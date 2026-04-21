@@ -1,0 +1,208 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Leaflet CSS（react-leaflet 必須）*/
+@import 'leaflet/dist/leaflet.css';
+
+/* ────────────────────────────────────────────────────────────
+   BREW-ROOTS グローバルスタイル
+   深夜の海と琥珀の酒、その色彩で世界を構築する
+──────────────────────────────────────────────────────────── */
+
+:root {
+  /* 色変数 — Tailwindテーマを補完 */
+  --color-sea-abyss:  #050d1a;
+  --color-sea-deep:   #0a1628;
+  --color-sea-mid:    #0f2540;
+  --color-amber-gold: #d4a400;
+  --color-teal-glow:  #2a7a6a;
+  --color-fog-light:  #d4e0ec;
+
+  /* スクロールバー */
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-sea-mid) var(--color-sea-abyss);
+}
+
+/* ── ベースリセット ───────────────────────────────────────── */
+html {
+  background: var(--color-sea-abyss);
+  color:      var(--color-fog-light);
+}
+
+body {
+  font-feature-settings: 'kern' 1, 'liga' 1;
+  -webkit-font-smoothing:  antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--color-sea-abyss);
+}
+
+/* ── スクロールバー（webkit）─────────────────────────────── */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-sea-abyss);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-sea-mid);
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-teal-glow);
+}
+
+/* ── 選択色 ──────────────────────────────────────────────── */
+::selection {
+  background: rgba(42, 122, 106, 0.3);
+  color:      var(--color-fog-light);
+}
+
+/* ── Leaflet ポップアップ ダークテーマ上書き ─────────────── */
+.brew-roots-popup .leaflet-popup-content-wrapper {
+  background: transparent !important;
+  border:     none !important;
+  box-shadow: 0 0 24px rgba(5,13,26,0.8), 0 0 0 1px rgba(42,122,106,0.2) !important;
+  border-radius: 10px !important;
+  padding: 0 !important;
+}
+.brew-roots-popup .leaflet-popup-content {
+  margin: 0 !important;
+  width: auto !important;
+}
+.brew-roots-popup .leaflet-popup-tip-container {
+  display: none !important;
+}
+.brew-roots-popup .leaflet-popup-close-button {
+  color: rgba(200,212,224,0.5) !important;
+  font-size: 16px !important;
+  right: 6px !important;
+  top:   4px !important;
+}
+.brew-roots-popup .leaflet-popup-close-button:hover {
+  color: #c8d4e0 !important;
+}
+/* Leaflet コントロールをダークに */
+.leaflet-control-zoom a {
+  background: rgba(10,22,40,0.9) !important;
+  color: #c8d4e0 !important;
+  border-color: rgba(42,122,106,0.3) !important;
+}
+.leaflet-control-zoom a:hover {
+  background: rgba(42,122,106,0.2) !important;
+}
+.leaflet-control-attribution {
+  background: rgba(5,13,26,0.7) !important;
+  color: rgba(128,144,168,0.6) !important;
+  font-size: 9px !important;
+}
+.leaflet-control-attribution a {
+  color: rgba(74,184,160,0.6) !important;
+}
+
+/* ── テキストシマー（NarrativeBanner用）─────────────────── */
+.text-shimmer {
+  background: linear-gradient(
+    90deg,
+    var(--color-fog-light) 0%,
+    var(--color-amber-gold) 40%,
+    var(--color-fog-light) 80%,
+    var(--color-amber-gold) 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer 3s linear infinite;
+}
+
+/* ── アニメーションキーフレーム ──────────────────────────── */
+
+@keyframes shimmer {
+  0%   { background-position: -200% center; }
+  100% { background-position:  200% center; }
+}
+
+@keyframes pulse-teal {
+  0%, 100% { opacity: 0.4; transform: scale(1); }
+  50%       { opacity: 1;   transform: scale(1.3); }
+}
+
+@keyframes pulse-gold {
+  0%, 100% {
+    opacity: 0.5;
+    transform: scale(1);
+    filter: drop-shadow(0 0 4px rgba(212,164,0,0.3));
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.4);
+    filter: drop-shadow(0 0 12px rgba(212,164,0,0.8));
+  }
+}
+
+@keyframes pulse-storm {
+  0%, 100% { opacity: 0.6; transform: scale(1); }
+  50%       { opacity: 1;   transform: scale(1.5); }
+}
+
+@keyframes pulse-fog {
+  0%, 100% { opacity: 0.3; }
+  50%       { opacity: 0.7; }
+}
+
+@keyframes wave-drift {
+  0%, 100% { transform: translateY(0px)  rotate(0deg); }
+  33%       { transform: translateY(-4px) rotate(0.5deg); }
+  66%       { transform: translateY(2px)  rotate(-0.3deg); }
+}
+
+@keyframes fog-drift {
+  0%   { transform: translateX(-3%) translateY(0%);   opacity: 0.3; }
+  100% { transform: translateX(3%)  translateY(-2%);  opacity: 0.6; }
+}
+
+@keyframes breathe {
+  0%, 100% { opacity: 0.7; transform: scale(1);    }
+  50%       { opacity: 1;   transform: scale(1.02); }
+}
+
+@keyframes tide {
+  0%, 100% { transform: scaleX(1)    scaleY(1);    }
+  50%       { transform: scaleX(1.01) scaleY(0.99); }
+}
+
+/* ── カスタムユーティリティ ──────────────────────────────── */
+@layer utilities {
+  .backdrop-blur-xs {
+    backdrop-filter: blur(2px);
+  }
+
+  /* 深海的なテキストグロー */
+  .glow-teal {
+    text-shadow: 0 0 8px rgba(42, 122, 106, 0.6);
+  }
+  .glow-gold {
+    text-shadow: 0 0 8px rgba(212, 164, 0, 0.6);
+  }
+  .glow-fog {
+    text-shadow: 0 0 6px rgba(200, 212, 224, 0.4);
+  }
+
+  /* ボックスグロー */
+  .box-glow-teal {
+    box-shadow: 0 0 20px rgba(42, 122, 106, 0.3);
+  }
+  .box-glow-gold {
+    box-shadow: 0 0 20px rgba(212, 164, 0, 0.3);
+  }
+
+  /* line-clamp */
+  .line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}

@@ -1,0 +1,1133 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastUpdated": "2026-04-17T07:00:00.000Z",
+  "totalCount": 27,
+  "brandDatabase": {
+    "updatedAt": "2026-04-17T07:00:00.000Z",
+    "sources": [
+      "https://shimazake.com/kuramotolist/",
+      "https://store.shopping.yahoo.co.jp/tokyoislands-sawarab/c5e7bcf2.html",
+      "https://www.shimarket.tokyo/product-list/2",
+      "https://katidoki.shop/view/category/0000002706"
+    ],
+    "brands": {
+      "oshima": ["御神火", "御神火 天上", "御神火 凪海", "御神火 いにしえ", "御神火 芋"],
+      "toshima": ["さくゆり"],
+      "niijima": ["嶋自慢", "嶋自慢 樫樽貯蔵", "嶋自慢 芋", "嶋自慢 羽伏浦", "七福 嶋自慢", "波の上の月", "落陽"],
+      "shikinejima": ["地鉈"],
+      "kozushima": ["盛若", "盛若 樫樽貯蔵"],
+      "miyakejima": ["雄山一"],
+      "mikurajima": [],
+      "hachijojima": ["八重椿", "島流し", "江戸酎", "一本釣り", "情け嶋", "情け嶋 鬼ラベル", "情け嶋 芋", "麦冠 情け嶋", "黒潮", "JONNALIE", "黄八丈", "島の華", "潮梅"],
+      "aogashima": ["青酎", "あおちゅう", "青酎 池の沢", "青酎 GREEN", "青酎 伝承 流人", "青酎 恋ケ奥"],
+      "chichijima": ["小笠原ラム", "パッションリキュール"],
+      "hahajima": []
+    },
+    "note": "七窪（東酒造/鹿児島）・侍士の門（太久保酒造/鹿児島）・千本桜は東京島酒ではないため除外"
+  },
+  "stores": [
+    {
+      "id": "store-r1-tokyoairando",
+      "name": "東京愛らんど",
+      "nameKana": "とうきょうあいらんど",
+      "category": "liquor_store",
+      "address": "東京都港区海岸1-12-2 竹芝客船ターミナル内",
+      "addressDetail": "竹芝客船ターミナル内",
+      "prefecture": "東京都",
+      "city": "港区",
+      "postalCode": "105-0022",
+      "coordinates": {
+        "lat": 35.6553,
+        "lng": 139.7596,
+        "geocoded": true,
+        "geocodedAt": "2026-04-16T10:00:00+09:00",
+        "geocoder": "nominatim"
+      },
+      "isOfficialPartner": true,
+      "featuredIslandId": "aogashima",
+      "featuredIslandComment": "島から届けられた焼酎・くさやを販売。東京諸島へのフェリー乗り場直結。",
+      "handled_brands": ["御神火", "嶋自慢", "盛若", "雄山一", "情け嶋", "八重椿", "島流し", "江戸酎", "黒潮", "島の華", "青酎", "あおちゅう", "さくゆり", "小笠原ラム"],
+      "stockInfo": [
+        {
+          "islandId": "aogashima",
+          "brandIds": [],
+          "stockLevel": "normal",
+          "lastConfirmedAt": "2026-04-16T00:00:00+09:00"
+        },
+        {
+          "islandId": "hachijojima",
+          "brandIds": [],
+          "stockLevel": "normal",
+          "lastConfirmedAt": "2026-04-16T00:00:00+09:00"
+        }
+      ],
+      "phone": "03-5472-6559",
+      "website": "http://www.islands-net.metro.tokyo.jp/shop/index.html",
+      "dataSource": {
+        "route": 1,
+        "sourceType": "official_store_list",
+        "sourceUrl": "https://shimazake.com/145/",
+        "collectedAt": "2026-04-16T10:00:00+09:00",
+        "collectedBy": "system",
+        "rawText": "東京愛らんど / 〒105-0022 東京都港区海岸1-12-2 竹芝客船ターミナル内 / TEL:03-5472-6559 / 7:00〜22:00 / 年中無休",
+        "verified": false
+      },
+      "createdAt": "2026-04-16T10:00:00+09:00",
+      "updatedAt": "2026-04-17T07:00:00+09:00",
+      "isActive": true
+    },
+    {
+      "id": "store-r1-shimaya",
+      "name": "お酒の総合館 シマヤ酒店",
+      "nameKana": "おさけのそうごうかん しまやさかてん",
+      "category": "liquor_store",
+      "address": "千葉県千葉市若葉区みつわ台3-14-23",
+      "addressDetail": null,
+      "prefecture": "千葉県",
+      "city": "千葉市若葉区",
+      "postalCode": "264-0032",
+      "coordinates": {
+        "lat": 35.6387515,
+        "lng": 140.1347843,
+        "geocoded": true,
+        "geocodedAt": "2026-04-16T08:00:06.424Z",
+        "geocoder": "nominatim"
+      },
+      "isOfficialPartner": true,
+      "featuredIslandId": "aogashima",
+      "featuredIslandComment": "東京島酒コーナーを設置。巨大冷蔵設備・ワインセラー完備。Rakutenでもオンライン販売。",
+      "handled_brands": ["青酎", "あおちゅう"],
+      "stockInfo": [
+        {
+          "islandId": "aogashima",
+          "brandIds": [],
+          "stockLevel": "unknown",
+          "notes": "東京島酒コーナーあり。詳細銘柄は要確認"
+        }
+      ],
+      "phone": "043-252-3251",
+      "website": "http://www.shimaya-sake.com",
+      "dataSource": {
+        "route": 1,
+        "sourceType": "official_store_list",
+        "sourceUrl": "https://shimazake.com/509/",
+        "collectedAt": "2026-04-16T10:00:00+09:00",
+        "collectedBy": "system",
+        "rawText": "お酒の総合館 シマヤ酒店 / 〒264-0032 千葉県千葉市若葉区みつわ台3-14-23 / TEL:043-252-3251 / http://www.shimaya-sake.com",
+        "verified": false
+      },
+      "createdAt": "2026-04-16T10:00:00+09:00",
+      "updatedAt": "2026-04-17T07:00:00+09:00",
+      "isActive": true,
+      "adminNotes": "千葉市のため都外。要ジオコーディング。"
+    },
+    {
+      "id": "store-r1-asamisa",
+      "name": "浅見酒店",
+      "nameKana": "あさみさかてん",
+      "category": "liquor_store",
+      "address": "東京都立川市富士見町1-2-7",
+      "addressDetail": null,
+      "prefecture": "東京都",
+      "city": "立川市",
+      "postalCode": "190-0013",
+      "coordinates": {
+        "lat": 35.6960112,
+        "lng": 139.3990041,
+        "geocoded": true,
+        "geocodedAt": "2026-04-16T08:00:06.424Z",
+        "geocoder": "nominatim"
+      },
+      "isOfficialPartner": true,
+      "featuredIslandId": "aogashima",
+      "handled_brands": [],
+      "stockInfo": [],
+      "phone": "042-522-2823",
+      "website": "http://www.sakaya.cc/",
+      "dataSource": {
+        "route": 1,
+        "sourceType": "official_store_list",
+        "sourceUrl": "https://shimazake.com/164/",
+        "collectedAt": "2026-04-16T10:00:00+09:00",
+        "collectedBy": "system",
+        "rawText": "浅見酒店 / 〒190-0013 東京都立川市富士見町1-2-7 / http://www.sakaya.cc/",
+        "verified": false
+      },
+      "createdAt": "2026-04-16T10:00:00+09:00",
+      "updatedAt": "2026-04-17T07:00:00+09:00",
+      "isActive": true,
+      "adminNotes": "電話番号042-522-2823（たちかわ観光ナビより補完）。扱い銘柄要確認。"
+    },
+    {
+      "id": "store-r1-yamazakiya",
+      "name": "酒と自然食品の店 ヤマザキヤ",
+      "nameKana": "さけとしぜんしょくひんのみせ やまざきや",
+      "category": "liquor_store",
+      "address": "東京都杉並区",
+      "addressDetail": null,
+      "prefecture": "東京都",
+      "city": "杉並区",
+      "postalCode": null,
+      "coordinates": {
+        "lat": 35.6994929,
+        "lng": 139.6362876,
+        "geocoded": true,
+        "geocodedAt": "2026-04-16T08:00:06.424Z",
+        "geocoder": "nominatim"
+      },
+      "isOfficialPartner": true,
+      "featuredIslandId": "aogashima",
+      "featuredIslandComment": "青酎全種類・八丈興発の島酒を取扱い。島酒に精通した専門店。",
+      "handled_brands": ["青酎", "あおちゅう", "青酎 池の沢", "青酎 GREEN", "青酎 伝承 流人", "青酎 恋ケ奥", "情け嶋", "麦冠 情け嶋"],
+      "stockInfo": [
+        {
+          "islandId": "aogashima",
+          "brandIds": [],
+          "stockLevel": "rich",
+          "notes": "青酎全種類取扱い"
+        },
+        {
+          "islandId": "hachijojima",
+          "brandIds": [],
+          "stockLevel": "normal",
+          "notes": "八丈興発の島酒（情け嶋系）"
+        }
+      ],
+      "phone": null,
+      "website": "http://yamazakiya.biz/",
+      "dataSource": {
+        "route": 1,
+        "sourceType": "official_store_list",
+        "sourceUrl": "https://shimazake.com/112/",
+        "collectedAt": "2026-04-16T10:00:00+09:00",
+        "collectedBy": "system",
+        "rawText": "酒と自然食品の店 ヤマザキヤ / 東京都杉並区 / http://yamazakiya.biz/ / 取扱：青酎全種・八丈興発",
+        "verified": false
+      },
+      "createdAt": "2026-04-16T10:00:00+09:00",
+      "updatedAt": "2026-04-17T07:00:00+09:00",
+      "isActive": true,
+      "adminNotes": "住所が区名のみ。番地・電話番号未取得。要確認。"
+    },
+    {
+      "id": "store-r1-araki",
+      "name": "乙焼酎専門居酒屋 黒門町あら木",
+      "nameKana": "おつしょうちゅうせんもんいざかや くろもんちょうあらき",
+      "category": "izakaya",
+      "address": "東京都台東区上野1-12-4",
+      "addressDetail": null,
+      "prefecture": "東京都",
+      "city": "台東区",
+      "postalCode": null,
+      "coordinates": {
+        "lat": 35.7066556,
+        "lng": 139.7715506,
+        "geocoded": true,
+        "geocodedAt": "2026-04-16T08:00:06.424Z",
+        "geocoder": "nominatim"
+      },
+      "isOfficialPartner": true,
+      "featuredIslandId": "aogashima",
+      "featuredIslandComment": "東京島酒全47銘柄・乙焼酎300銘柄をグラス/ボトルで提供。島酒に最も精通した居酒屋の一つ。",
+      "handled_brands": ["御神火", "嶋自慢", "盛若", "雄山一", "情け嶋", "麦冠 情け嶋", "八重椿", "島流し", "江戸酎", "黒潮", "島の華", "青酎", "あおちゅう", "青酎 池の沢", "青酎 GREEN"],
+      "stockInfo": [
+        {
+          "islandId": "aogashima",
+          "brandIds": [],
+          "stockLevel": "rich",
+          "notes": "東京島酒全47銘柄取扱い"
+        },
+        {
+          "islandId": "hachijojima",
+          "brandIds": [],
+          "stockLevel": "rich"
+        },
+        {
+          "islandId": "miyakejima",
+          "brandIds": [],
+          "stockLevel": "rich"
+        }
+      ],
+      "phone": "03-3832-5042",
+      "website": "http://www.sakearaki.com",
+      "dataSource": {
+        "route": 1,
+        "sourceType": "official_store_list",
+        "sourceUrl": "https://shimazake.com/616/",
+        "collectedAt": "2026-04-16T10:00:00+09:00",
+        "collectedBy": "system",
+        "rawText": "乙焼酎専門居酒屋 黒門町あら木 / 東京都台東区上野1-12-4 / TEL:03-3832-5042 / 東京島酒全47銘柄・乙焼酎300銘柄",
+        "verified": false
+      },
+      "createdAt": "2026-04-16T10:00:00+09:00",
+      "updatedAt": "2026-04-17T07:00:00+09:00",
+      "isActive": true
+    },
+    {
+      "id": "store-r1-ukedzuki",
+      "name": "ウケヅキ",
+      "nameKana": "うけづき",
+      "category": "izakaya",
+      "address": "東京都中央区入船2-5-10 平成ビル1階",
+      "addressDetail": "平成ビル1階",
+      "prefecture": "東京都",
+      "city": "中央区",
+      "postalCode": null,
+      "coordinates": {
+        "lat": 35.671909,
+        "lng": 139.776937,
+        "geocoded": true,
+        "geocodedAt": "2026-04-16T08:00:06.424Z",
+        "geocoder": "nominatim"
+      },
+      "isOfficialPartner": true,
+      "featuredIslandId": "aogashima",
+      "featuredIslandComment": "東京島酒のテイスティングイベントを定期開催。青ヶ島のひんぎゃの塩を料理に使用。",
+      "handled_brands": ["青酎", "あおちゅう"],
+      "stockInfo": [
+        {
+          "islandId": "aogashima",
+          "brandIds": [],
+          "stockLevel": "normal",
+          "notes": "ひんぎゃの塩使用。東京島酒イベント常連店"
+        }
+      ],
+      "phone": "03-5540-2171",
+      "website": null,
+      "dataSource": {
+        "route": 1,
+        "sourceType": "official_store_list",
+        "sourceUrl": "https://shimazake.com/499/",
+        "collectedAt": "2026-04-16T10:00:00+09:00",
+        "collectedBy": "system",
+        "rawText": "ウケヅキ / 東京都中央区入船2-5-10 平成ビル1階 / TEL:03-5540-2171 / 15:00〜23:00",
+        "verified": false
+      },
+      "createdAt": "2026-04-16T10:00:00+09:00",
+      "updatedAt": "2026-04-17T07:00:00+09:00",
+      "isActive": true
+    },
+    {
+      "id": "store-r1-okimikura",
+      "name": "Bistro おきみくら",
+      "nameKana": "びすとろ おきみくら",
+      "category": "restaurant",
+      "address": "東京都品川区南品川3-5-3 青横ビル3F",
+      "addressDetail": "青横ビル3F",
+      "prefecture": "東京都",
+      "city": "品川区",
+      "postalCode": "140-0004",
+      "coordinates": {
+        "lat": 35.6087868,
+        "lng": 139.7439037,
+        "geocoded": true,
+        "geocodedAt": "2026-04-16T08:00:06.424Z",
+        "geocoder": "nominatim"
+      },
+      "isOfficialPartner": true,
+      "featuredIslandId": "miyakejima",
+      "featuredIslandComment": "前身は三宅島のプチホテル。三宅島食材・島酒を使ったビストロ料理。",
+      "handled_brands": ["雄山一"],
+      "stockInfo": [
+        {
+          "islandId": "miyakejima",
+          "brandIds": [],
+          "stockLevel": "normal",
+          "notes": "前身ホテルが三宅島所在。三宅島食材使用"
+        }
+      ],
+      "phone": "03-5715-3688",
+      "website": "http://www.okimikura.com/index.php",
+      "dataSource": {
+        "route": 1,
+        "sourceType": "official_store_list",
+        "sourceUrl": "https://shimazake.com/195/",
+        "collectedAt": "2026-04-16T10:00:00+09:00",
+        "collectedBy": "system",
+        "rawText": "Bistro おきみくら / 〒140-0004 東京都品川区南品川3-5-3 青横ビル3F / TEL:03-5715-3688",
+        "verified": false
+      },
+      "createdAt": "2026-04-16T10:00:00+09:00",
+      "updatedAt": "2026-04-17T07:00:00+09:00",
+      "isActive": true
+    },
+    {
+      "id": "store-r1-hizokura",
+      "name": "焼酎Bar 秘蔵",
+      "nameKana": "しょうちゅうばー ひめくら",
+      "category": "bar",
+      "address": "東京都墨田区向島4-26-6",
+      "addressDetail": null,
+      "prefecture": "東京都",
+      "city": "墨田区",
+      "postalCode": null,
+      "coordinates": {
+        "lat": 35.715684,
+        "lng": 139.81288,
+        "geocoded": true,
+        "geocodedAt": "2026-04-16T08:00:06.424Z",
+        "geocoder": "nominatim"
+      },
+      "isOfficialPartner": true,
+      "featuredIslandId": "aogashima",
+      "featuredIslandComment": "約900銘柄の焼酎を在庫。青酎含む東京島酒を取扱い。押上駅徒歩7分。",
+      "handled_brands": ["青酎", "あおちゅう"],
+      "stockInfo": [
+        {
+          "islandId": "aogashima",
+          "brandIds": [],
+          "stockLevel": "unknown",
+          "notes": "900銘柄中に島酒含む。詳細要確認"
+        }
+      ],
+      "phone": "03-3625-1856",
+      "website": null,
+      "dataSource": {
+        "route": 1,
+        "sourceType": "official_store_list",
+        "sourceUrl": "https://shimazake.com/482/",
+        "collectedAt": "2026-04-16T10:00:00+09:00",
+        "collectedBy": "system",
+        "rawText": "焼酎Bar[秘蔵] / 東京都墨田区向島4-26-6 / TEL:03-3625-1856 / 18:00〜23:30 / 約900銘柄",
+        "verified": false
+      },
+      "createdAt": "2026-04-16T10:00:00+09:00",
+      "updatedAt": "2026-04-17T07:00:00+09:00",
+      "isActive": true
+    },
+    {
+      "id": "store-r1-yoshikatsu",
+      "name": "押上 よしかつ（佳勝）",
+      "nameKana": "おしあげ よしかつ",
+      "category": "izakaya",
+      "address": "東京都墨田区業平5-10-2",
+      "addressDetail": null,
+      "prefecture": "東京都",
+      "city": "墨田区",
+      "postalCode": null,
+      "coordinates": {
+        "lat": 35.7074,
+        "lng": 139.817308,
+        "geocoded": true,
+        "geocodedAt": "2026-04-16T08:00:06.424Z",
+        "geocoder": "nominatim"
+      },
+      "isOfficialPartner": true,
+      "featuredIslandId": "aogashima",
+      "featuredIslandComment": "「東京の味・東京の酒」をコンセプトに東京島酒造組合加盟全蔵の酒を取扱い。青酎含む全島対応。",
+      "handled_brands": ["御神火", "嶋自慢", "盛若", "雄山一", "情け嶋", "八重椿", "島流し", "青酎", "あおちゅう"],
+      "stockInfo": [
+        {
+          "islandId": "oshima",
+          "brandIds": [],
+          "stockLevel": "normal"
+        },
+        {
+          "islandId": "hachijojima",
+          "brandIds": [],
+          "stockLevel": "normal"
+        },
+        {
+          "islandId": "aogashima",
+          "brandIds": [],
+          "stockLevel": "normal"
+        },
+        {
+          "islandId": "miyakejima",
+          "brandIds": [],
+          "stockLevel": "normal"
+        }
+      ],
+      "phone": "03-3829-6468",
+      "website": "http://www.hotpepper.jp/strJ000104266/",
+      "dataSource": {
+        "route": 1,
+        "sourceType": "official_store_list",
+        "sourceUrl": "https://shimazake.com/1/",
+        "collectedAt": "2026-04-16T10:00:00+09:00",
+        "collectedBy": "system",
+        "rawText": "押上 よしかつ（佳勝）/ 東京都墨田区業平5-10-2 / TEL:03-3829-6468 / 東京島酒造組合加盟全蔵元の酒を取扱い",
+        "verified": false
+      },
+      "createdAt": "2026-04-16T10:00:00+09:00",
+      "updatedAt": "2026-04-17T07:00:00+09:00",
+      "isActive": true
+    },
+    {
+      "id": "store-r1-nike",
+      "name": "ジャパニーズ・ダイナー・ニケ",
+      "nameKana": "じゃぱにーず だいなー にけ",
+      "category": "restaurant",
+      "address": "神奈川県横浜市中区野毛町1-5 港興産ビル1号館106",
+      "addressDetail": "港興産ビル1号館106",
+      "prefecture": "神奈川県",
+      "city": "横浜市中区",
+      "postalCode": "231-0064",
+      "coordinates": {
+        "lat": 35.44722,
+        "lng": 139.6282,
+        "geocoded": true,
+        "geocodedAt": "2026-04-16T08:00:06.424Z",
+        "geocoder": "nominatim"
+      },
+      "isOfficialPartner": true,
+      "featuredIslandId": "aogashima",
+      "featuredIslandComment": "多くの東京島酒を取り揃え。ダイビングショップ併設のジャパニーズダイナー。青酎取扱い。",
+      "handled_brands": ["青酎", "あおちゅう"],
+      "stockInfo": [
+        {
+          "islandId": "aogashima",
+          "brandIds": [],
+          "stockLevel": "normal"
+        }
+      ],
+      "phone": "045-567-7152",
+      "website": "http://jd-nike.com/Diner",
+      "dataSource": {
+        "route": 1,
+        "sourceType": "official_store_list",
+        "sourceUrl": "https://shimazake.com/551/",
+        "collectedAt": "2026-04-16T10:00:00+09:00",
+        "collectedBy": "system",
+        "rawText": "NIKE ジャパニーズ・ダイナー・ニケ / 〒231-0064 神奈川県横浜市中区野毛町1-5 / TEL:045-567-7152 / ダイビングショップ併設",
+        "verified": false
+      },
+      "createdAt": "2026-04-16T10:00:00+09:00",
+      "updatedAt": "2026-04-17T07:00:00+09:00",
+      "isActive": true
+    },
+    {
+      "id": "store-r2-raidon",
+      "name": "和酒・煮込み らいどん 谷中店",
+      "nameKana": "わしゅ にこみ らいどん やなかてん",
+      "category": "izakaya",
+      "address": "東京都台東区谷中3-24-7",
+      "addressDetail": null,
+      "prefecture": "東京都",
+      "city": "台東区",
+      "postalCode": null,
+      "coordinates": {
+        "lat": 35.726835,
+        "lng": 139.7658348,
+        "geocoded": true,
+        "geocodedAt": "2026-04-16T08:00:06.424Z",
+        "geocoder": "nominatim"
+      },
+      "isOfficialPartner": false,
+      "featuredIslandId": "hachijojima",
+      "featuredIslandComment": "八丈島焼酎を取扱い。JR西日暮里駅3番出口徒歩5分。",
+      "handled_brands": ["情け嶋", "八重椿"],
+      "stockInfo": [
+        {
+          "islandId": "hachijojima",
+          "brandIds": [],
+          "stockLevel": "normal",
+          "notes": "八丈島焼酎取扱い確認。七窪（鹿児島産）との混同あり要再確認"
+        }
+      ],
+      "phone": "03-5834-8878",
+      "website": null,
+      "dataSource": {
+        "route": 2,
+        "sourceType": "blog",
+        "sourceUrl": "https://otonano-shumatsu.com/articles/490766",
+        "collectedAt": "2026-04-16T10:30:00+09:00",
+        "collectedBy": "system",
+        "rawText": "和酒・煮込みらいどん谷中店 / 東京都台東区谷中3-24-7 / TEL:03-5834-8878",
+        "verified": false
+      },
+      "createdAt": "2026-04-16T10:30:00+09:00",
+      "updatedAt": "2026-04-17T07:00:00+09:00",
+      "isActive": true,
+      "adminNotes": "おとなの週末Web記事（Route 2）由来。元記事で七窪と記載あるが七窪は鹿児島産（東酒造）のため東京島酒ではない。実際の取扱い東京島酒銘柄は要再確認。"
+    },
+    {
+      "id": "store-r2-igor-cosy",
+      "name": "居酒場 IGOR COSY",
+      "nameKana": "いざかば いごーる こーじー",
+      "category": "izakaya",
+      "address": "東京都渋谷区上原1-36-15 トーカンマンション",
+      "addressDetail": "トーカンマンション",
+      "prefecture": "東京都",
+      "city": "渋谷区",
+      "postalCode": null,
+      "coordinates": {
+        "lat": 35.6690181,
+        "lng": 139.6843225,
+        "geocoded": true,
+        "geocodedAt": "2026-04-16T08:00:06.424Z",
+        "geocoder": "nominatim"
+      },
+      "isOfficialPartner": false,
+      "featuredIslandId": "hachijojima",
+      "featuredIslandComment": "八丈島焼酎「情け嶋」「麦冠 情け嶋」を取扱い。代々木上原駅徒歩1分。",
+      "handled_brands": ["情け嶋", "麦冠 情け嶋"],
+      "stockInfo": [
+        {
+          "islandId": "hachijojima",
+          "brandIds": [],
+          "stockLevel": "normal",
+          "notes": "情け嶋・麦冠情け嶋の取扱い確認。千本桜は東京島酒銘柄ではないため除外"
+        }
+      ],
+      "phone": "03-6407-8373",
+      "website": null,
+      "dataSource": {
+        "route": 2,
+        "sourceType": "blog",
+        "sourceUrl": "https://otonano-shumatsu.com/articles/490766",
+        "collectedAt": "2026-04-16T10:30:00+09:00",
+        "collectedBy": "system",
+        "rawText": "居酒場IGOR COSY / 東京都渋谷区上原1-36-15トーカンマンション / TEL:03-6407-8373 / 取扱：情け嶋・麦冠情け嶋",
+        "verified": false
+      },
+      "createdAt": "2026-04-16T10:30:00+09:00",
+      "updatedAt": "2026-04-17T07:00:00+09:00",
+      "isActive": true,
+      "adminNotes": "おとなの週末Web記事由来。千本桜は東京島酒ではないため除外。"
+    },
+    {
+      "id": "store-r2-katidoki-online",
+      "name": "酒の勝鬨（オンライン）",
+      "nameKana": "さけのかちどき",
+      "category": "online_store",
+      "address": "オンラインショップ",
+      "addressDetail": null,
+      "prefecture": "オンライン",
+      "city": "オンライン",
+      "postalCode": null,
+      "coordinates": {
+        "lat": null,
+        "lng": null,
+        "geocoded": false
+      },
+      "isOfficialPartner": false,
+      "featuredIslandId": "aogashima",
+      "featuredIslandComment": "青酎「池の沢35度」「麦25/35度」「伝承流人」「GREEN」「恋ケ奥」などを在庫。在庫状況はリアルタイムで変動。",
+      "handled_brands": ["青酎 池の沢", "青酎 麦", "青酎 GREEN", "青酎 伝承 流人", "青酎 恋ケ奥", "あおちゅう"],
+      "stockInfo": [
+        {
+          "islandId": "aogashima",
+          "brandIds": [],
+          "stockLevel": "normal",
+          "lastConfirmedAt": "2026-04-17T00:00:00+09:00",
+          "notes": "池の沢35°¥7040/1800ml、麦25°¥3465/1800ml、伝承流人30°¥11000、GREEN20°¥3300/700ml、恋ケ奥30°¥6050など複数在庫確認"
+        }
+      ],
+      "phone": null,
+      "website": "https://katidoki.shop/view/category/0000002714",
+      "dataSource": {
+        "route": 2,
+        "sourceType": "blog",
+        "sourceUrl": "https://katidoki.shop/view/category/0000002714",
+        "collectedAt": "2026-04-16T10:00:00+09:00",
+        "collectedBy": "system",
+        "rawText": "酒の勝鬨 青ヶ島酒造カテゴリ / 青酎全種在庫確認",
+        "verified": true,
+        "verifiedAt": "2026-04-17T07:00:00+09:00"
+      },
+      "createdAt": "2026-04-16T10:00:00+09:00",
+      "updatedAt": "2026-04-17T07:00:00+09:00",
+      "isActive": true,
+      "adminNotes": "オンラインショップのためジオコーディングスキップ"
+    },
+    {
+      "id": "store-r2-showa",
+      "name": "鶏と本格焼酎 昭和",
+      "nameKana": "とりとほんかくしょうちゅう しょうわ",
+      "category": "izakaya",
+      "address": "東京都新宿区新宿2-1-6 新宿WESTビル1階",
+      "addressDetail": "新宿WESTビル1階",
+      "prefecture": "東京都",
+      "city": "新宿区",
+      "postalCode": null,
+      "coordinates": {
+        "lat": 35.6900255,
+        "lng": 139.7089198,
+        "geocoded": true,
+        "geocodedAt": "2026-04-16T08:00:06.424Z",
+        "geocoder": "nominatim"
+      },
+      "isOfficialPartner": false,
+      "featuredIslandId": "hachijojima",
+      "featuredIslandComment": "八丈島焼酎を提供。丸ノ内線新宿御苑前駅1番出口徒歩3分。",
+      "handled_brands": ["情け嶋", "八重椿"],
+      "stockInfo": [
+        {
+          "islandId": "hachijojima",
+          "brandIds": [],
+          "stockLevel": "normal",
+          "lastConfirmedAt": "2026-04-16T00:00:00+09:00",
+          "notes": "侍士の門は鹿児島産（太久保酒造）のため東京島酒ではない。実際の取扱い東京島酒銘柄は要再確認"
+        }
+      ],
+      "phone": "03-5944-0400",
+      "website": null,
+      "dataSource": {
+        "route": 2,
+        "sourceType": "blog",
+        "sourceUrl": "https://otonano-shumatsu.com/articles/490766",
+        "collectedAt": "2026-04-16T11:00:00+09:00",
+        "collectedBy": "system",
+        "rawText": "鶏と本格焼酎昭和 / 東京都新宿区新宿2-1-6新宿WESTビル1階 / TEL:03-5944-0400",
+        "verified": false
+      },
+      "createdAt": "2026-04-16T11:00:00+09:00",
+      "updatedAt": "2026-04-17T07:00:00+09:00",
+      "isActive": true,
+      "adminNotes": "侍士の門（太久保酒造/鹿児島）は東京島酒ではないため除外。実際の東京島酒銘柄要確認。"
+    },
+    {
+      "id": "store-r2-aogashimaya",
+      "name": "青ヶ島屋",
+      "nameKana": "あおがしまや",
+      "category": "izakaya",
+      "address": "東京都新宿区西新宿7-15-15 東宝観光ビル2階",
+      "addressDetail": "東宝観光ビル2階",
+      "prefecture": "東京都",
+      "city": "新宿区",
+      "postalCode": null,
+      "coordinates": {
+        "lat": 35.6955705,
+        "lng": 139.6977013,
+        "geocoded": true,
+        "geocodedAt": "2026-04-16T08:00:06.424Z",
+        "geocoder": "nominatim"
+      },
+      "isOfficialPartner": false,
+      "featuredIslandId": "aogashima",
+      "featuredIslandComment": "店名に「青ヶ島」を冠する青酎専門店。杜氏名明記の農家銘柄を複数取扱い。大江戸線新宿西口駅D5出口徒歩3分。",
+      "handled_brands": ["青酎", "あおちゅう", "青酎 池の沢", "青酎 恋ケ奥", "青酎 GREEN"],
+      "stockInfo": [
+        {
+          "islandId": "aogashima",
+          "brandIds": [],
+          "stockLevel": "rich",
+          "lastConfirmedAt": "2026-04-16T00:00:00+09:00",
+          "notes": "青酎各種（直子・池の沢・恋ケ奥など杜氏名明記）860円〜複数農家銘柄を提供"
+        },
+        {
+          "islandId": "chichijima",
+          "brandIds": [],
+          "stockLevel": "normal"
+        },
+        {
+          "islandId": "hahajima",
+          "brandIds": [],
+          "stockLevel": "normal"
+        }
+      ],
+      "phone": "03-6908-9723",
+      "website": null,
+      "dataSource": {
+        "route": 2,
+        "sourceType": "blog",
+        "sourceUrl": "https://otonano-shumatsu.com/articles/490766",
+        "collectedAt": "2026-04-16T11:00:00+09:00",
+        "collectedBy": "system",
+        "rawText": "青ヶ島屋 / 東京都新宿区西新宿7-15-15東宝観光ビル2階 / TEL:03-6908-9723 / 青酎 直子（860円）他複数銘柄",
+        "verified": false
+      },
+      "createdAt": "2026-04-16T11:00:00+09:00",
+      "updatedAt": "2026-04-17T07:00:00+09:00",
+      "isActive": true,
+      "adminNotes": "青酎専門店。tokyoislands-net.jp公式掲載で青ヶ島・父島・母島の取扱い確認。"
+    },
+    {
+      "id": "store-r1-uta-to-ruri",
+      "name": "炭火焼き離島酒場ウタとルリ",
+      "nameKana": "すみびやきりとうさかばうたとるり",
+      "category": "izakaya",
+      "address": "東京都世田谷区太子堂1-12-25",
+      "addressDetail": "サンティビルB1",
+      "prefecture": "東京都",
+      "city": "世田谷区",
+      "postalCode": null,
+      "coordinates": { "lat": 35.6443, "lng": 139.6763, "geocoded": true, "geocodedAt": "2026-04-17T00:00:00+09:00", "geocoder": "nominatim" },
+      "isOfficialPartner": true,
+      "featuredIslandId": "aogashima",
+      "featuredIslandComment": "青ヶ島の離島留学生名に由来。青ヶ島牛の炭火焼きと青酎8種を提供。2024年11月オープン。",
+      "handled_brands": ["青酎", "あおちゅう", "青酎 池の沢", "青酎 GREEN", "青酎 伝承 流人"],
+      "stockInfo": [
+        { "islandId": "aogashima",   "brandIds": [], "stockLevel": "rich",   "notes": "青ヶ島焼酎8種・3年古酒あおちゅう・青ヶ島牛炭火焼き" },
+        { "islandId": "hachijojima", "brandIds": [], "stockLevel": "normal", "notes": "八丈島パッションフルーツジュース・チーズ" },
+        { "islandId": "kozushima",   "brandIds": [], "stockLevel": "normal", "notes": "神津島Hyuga Brewery明日葉ビール" },
+        { "islandId": "chichijima",  "brandIds": [], "stockLevel": "normal", "notes": "父島尾長鯛" }
+      ],
+      "phone": "03-5787-5434",
+      "website": null,
+      "dataSource": {
+        "route": 1, "sourceType": "official_store_list",
+        "sourceUrl": "https://www.tokyoislands-net.jp/shop/experience/?genre%5B%5D=tavern",
+        "collectedAt": "2026-04-17T00:00:00+09:00", "collectedBy": "system", "verified": true, "verifiedAt": "2026-04-17T07:00:00+09:00"
+      },
+      "createdAt": "2026-04-17T00:00:00+09:00", "updatedAt": "2026-04-17T07:00:00+09:00", "isActive": true,
+      "adminNotes": "tokyoislands-net.jp公式掲載。2024年11月オープン。青ヶ島屋の姉妹店的位置づけ。"
+    },
+    {
+      "id": "store-r1-toranomon-distillery",
+      "name": "酒食堂 虎ノ門蒸留所",
+      "nameKana": "さけしょくどう とらのもんじょうりゅうじょ",
+      "category": "restaurant",
+      "address": "東京都港区虎ノ門1-17-1",
+      "addressDetail": "虎ノ門ヒルズ ビジネスタワー3F",
+      "prefecture": "東京都",
+      "city": "港区",
+      "postalCode": null,
+      "coordinates": { "lat": 35.6678, "lng": 139.7499, "geocoded": true, "geocodedAt": "2026-04-17T00:00:00+09:00", "geocoder": "nominatim" },
+      "isOfficialPartner": true,
+      "featuredIslandId": "hachijojima",
+      "featuredIslandComment": "八丈島焼酎・新島焼酎など東京島酒を提供。虎ノ門横丁内。蒸留所併設。",
+      "handled_brands": ["情け嶋", "嶋自慢", "八重椿"],
+      "stockInfo": [
+        { "islandId": "hachijojima", "brandIds": [], "stockLevel": "normal" },
+        { "islandId": "niijima",     "brandIds": [], "stockLevel": "normal" }
+      ],
+      "phone": "03-6834-0049",
+      "website": "https://www.toranomonhills.com/toranomonyokocho/1018.html",
+      "dataSource": {
+        "route": 1, "sourceType": "official_store_list",
+        "sourceUrl": "https://www.tokyoislands-net.jp/shop/experience/?genre%5B%5D=tavern",
+        "collectedAt": "2026-04-17T00:00:00+09:00", "collectedBy": "system", "verified": true, "verifiedAt": "2026-04-17T07:00:00+09:00"
+      },
+      "createdAt": "2026-04-17T00:00:00+09:00", "updatedAt": "2026-04-17T07:00:00+09:00", "isActive": true,
+      "adminNotes": "電話番号を03-6205-7285→03-6834-0049に修正（tokyoislands-net.jp公式より）。"
+    },
+    {
+      "id": "store-r1-yorozu-hachioji",
+      "name": "萬",
+      "nameKana": "よろず",
+      "category": "izakaya",
+      "address": "東京都八王子市中町12-10",
+      "addressDetail": "村上ビル103",
+      "prefecture": "東京都",
+      "city": "八王子市",
+      "postalCode": null,
+      "coordinates": { "lat": 35.6584, "lng": 139.3361, "geocoded": true, "geocodedAt": "2026-04-17T00:00:00+09:00", "geocoder": "nominatim" },
+      "isOfficialPartner": true,
+      "featuredIslandId": "aogashima",
+      "featuredIslandComment": "青酎・八丈島・新島・大島・三宅島・神津島など常時20種以上の東京島酒を取扱い。11島全対応。",
+      "handled_brands": ["御神火", "さくゆり", "嶋自慢", "盛若", "雄山一", "情け嶋", "八重椿", "島流し", "黒潮", "青酎", "あおちゅう", "小笠原ラム"],
+      "stockInfo": [
+        { "islandId": "aogashima",   "brandIds": [], "stockLevel": "rich" },
+        { "islandId": "hachijojima", "brandIds": [], "stockLevel": "rich" },
+        { "islandId": "niijima",     "brandIds": [], "stockLevel": "normal" },
+        { "islandId": "oshima",      "brandIds": [], "stockLevel": "normal" },
+        { "islandId": "miyakejima",  "brandIds": [], "stockLevel": "normal" },
+        { "islandId": "kozushima",   "brandIds": [], "stockLevel": "normal" },
+        { "islandId": "toshima",     "brandIds": [], "stockLevel": "normal" },
+        { "islandId": "shikinejima", "brandIds": [], "stockLevel": "normal" },
+        { "islandId": "mikurajima",  "brandIds": [], "stockLevel": "normal" },
+        { "islandId": "chichijima",  "brandIds": [], "stockLevel": "normal" },
+        { "islandId": "hahajima",    "brandIds": [], "stockLevel": "normal" }
+      ],
+      "phone": "042-649-6964",
+      "website": null,
+      "dataSource": {
+        "route": 1, "sourceType": "official_store_list",
+        "sourceUrl": "https://www.tokyoislands-net.jp/shop/experience/?genre%5B%5D=tavern",
+        "collectedAt": "2026-04-17T00:00:00+09:00", "collectedBy": "system", "verified": true, "verifiedAt": "2026-04-17T07:00:00+09:00"
+      },
+      "createdAt": "2026-04-17T00:00:00+09:00", "updatedAt": "2026-04-17T07:00:00+09:00", "isActive": true,
+      "adminNotes": "tokyoislands-net.jp公式掲載。常時20種以上。全11島対応の希少な内地店。"
+    },
+    {
+      "id": "store-r1-tenku-asakusa",
+      "name": "東京諸島の創作料理と麦とろの店 天空",
+      "nameKana": "とうきょうしょとうのそうさくりょうりとむぎとろのみせ てんくう",
+      "category": "restaurant",
+      "address": "東京都台東区寿4-14-10",
+      "addressDetail": null,
+      "prefecture": "東京都",
+      "city": "台東区",
+      "postalCode": null,
+      "coordinates": { "lat": 35.7086, "lng": 139.7932, "geocoded": true, "geocodedAt": "2026-04-17T00:00:00+09:00", "geocoder": "nominatim" },
+      "isOfficialPartner": true,
+      "featuredIslandId": "hachijojima",
+      "featuredIslandComment": "東京諸島の食材・島酒を使った創作料理。大島・新島・式根島・八丈島の酒を提供。",
+      "handled_brands": ["御神火", "嶋自慢", "地鉈", "情け嶋", "八重椿", "島流し"],
+      "stockInfo": [
+        { "islandId": "oshima",      "brandIds": [], "stockLevel": "normal" },
+        { "islandId": "niijima",     "brandIds": [], "stockLevel": "normal" },
+        { "islandId": "shikinejima", "brandIds": [], "stockLevel": "normal" },
+        { "islandId": "hachijojima", "brandIds": [], "stockLevel": "rich"   }
+      ],
+      "phone": "03-5830-6455",
+      "website": "https://tenku.tokyo/",
+      "dataSource": {
+        "route": 1, "sourceType": "official_store_list",
+        "sourceUrl": "https://www.tokyoislands-net.jp/shop/experience/?genre%5B%5D=tavern",
+        "collectedAt": "2026-04-17T00:00:00+09:00", "collectedBy": "system", "verified": true, "verifiedAt": "2026-04-17T07:00:00+09:00"
+      },
+      "createdAt": "2026-04-17T00:00:00+09:00", "updatedAt": "2026-04-17T07:00:00+09:00", "isActive": true,
+      "adminNotes": "公式掲載では大島・新島・式根島・八丈島の取扱い確認（旧データの三宅島は要確認）。"
+    },
+    {
+      "id": "store-r1-kokkome",
+      "name": "八丈島居酒屋 こっこめ",
+      "nameKana": "はちじょうじまいざかや こっこめ",
+      "category": "izakaya",
+      "address": "東京都新宿区歌舞伎町1-1-5",
+      "addressDetail": "新宿花園ゴールデン街まねき通り2F",
+      "prefecture": "東京都",
+      "city": "新宿区",
+      "postalCode": null,
+      "coordinates": { "lat": 35.6940, "lng": 139.7047, "geocoded": true, "geocodedAt": "2026-04-17T00:00:00+09:00", "geocoder": "nominatim" },
+      "isOfficialPartner": true,
+      "featuredIslandId": "hachijojima",
+      "featuredIslandComment": "八丈島出身店主による居酒屋。八丈島焼酎・青酎・父島・母島の酒を提供。1杯500円〜。",
+      "handled_brands": ["情け嶋", "八重椿", "島流し", "江戸酎", "青酎", "あおちゅう", "小笠原ラム"],
+      "stockInfo": [
+        { "islandId": "hachijojima", "brandIds": [], "stockLevel": "rich"   },
+        { "islandId": "aogashima",   "brandIds": [], "stockLevel": "normal" },
+        { "islandId": "chichijima",  "brandIds": [], "stockLevel": "normal" },
+        { "islandId": "hahajima",    "brandIds": [], "stockLevel": "normal" }
+      ],
+      "phone": "080-9971-3471",
+      "website": null,
+      "dataSource": {
+        "route": 1, "sourceType": "official_store_list",
+        "sourceUrl": "https://www.tokyoislands-net.jp/shop/experience/?genre%5B%5D=tavern",
+        "collectedAt": "2026-04-17T00:00:00+09:00", "collectedBy": "system", "verified": true, "verifiedAt": "2026-04-17T07:00:00+09:00"
+      },
+      "createdAt": "2026-04-17T00:00:00+09:00", "updatedAt": "2026-04-17T07:00:00+09:00", "isActive": true,
+      "adminNotes": "公式掲載で八丈島・青ヶ島・父島・母島の取扱い確認。ゴールデン街内。"
+    },
+    {
+      "id": "store-r1-hamayan",
+      "name": "浜やん",
+      "nameKana": "はまやん",
+      "category": "izakaya",
+      "address": "東京都武蔵野市吉祥寺本町2-8-1",
+      "addressDetail": "早川ビルB1F",
+      "prefecture": "東京都",
+      "city": "武蔵野市",
+      "postalCode": null,
+      "coordinates": { "lat": 35.7038, "lng": 139.5787, "geocoded": true, "geocodedAt": "2026-04-17T00:00:00+09:00", "geocoder": "nominatim" },
+      "isOfficialPartner": true,
+      "featuredIslandId": "hachijojima",
+      "featuredIslandComment": "八丈島の食材・焼酎を提供する居酒屋。吉祥寺駅近。",
+      "handled_brands": ["情け嶋", "八重椿", "島流し", "江戸酎"],
+      "stockInfo": [
+        { "islandId": "hachijojima", "brandIds": [], "stockLevel": "rich" }
+      ],
+      "phone": "0422-22-0422",
+      "website": null,
+      "dataSource": {
+        "route": 1, "sourceType": "official_store_list",
+        "sourceUrl": "https://www.tokyoislands-net.jp/shop/experience/?genre%5B%5D=tavern",
+        "collectedAt": "2026-04-17T00:00:00+09:00", "collectedBy": "system", "verified": true, "verifiedAt": "2026-04-17T00:00:00+09:00"
+      },
+      "createdAt": "2026-04-17T00:00:00+09:00", "updatedAt": "2026-04-17T07:00:00+09:00", "isActive": true,
+      "adminNotes": "tokyoislands-net.jp公式掲載。2025年8月口コミ確認済み。"
+    },
+    {
+      "id": "store-r1-izakaya-hachijojima",
+      "name": "居酒屋 八丈島",
+      "nameKana": "いざかや はちじょうじま",
+      "category": "izakaya",
+      "address": "東京都豊島区西池袋1-22-4",
+      "addressDetail": null,
+      "prefecture": "東京都",
+      "city": "豊島区",
+      "postalCode": null,
+      "coordinates": { "lat": 35.7319, "lng": 139.7096, "geocoded": true, "geocodedAt": "2026-04-17T00:00:00+09:00", "geocoder": "nominatim" },
+      "isOfficialPartner": true,
+      "featuredIslandId": "hachijojima",
+      "featuredIslandComment": "池袋で八丈島の食・酒を提供。八丈島焼酎を中心に品揃え。",
+      "handled_brands": ["情け嶋", "八重椿", "島流し", "黒潮", "江戸酎"],
+      "stockInfo": [
+        { "islandId": "hachijojima", "brandIds": [], "stockLevel": "rich" }
+      ],
+      "phone": "03-5391-5810",
+      "website": "https://hachijoujima.owst.jp/",
+      "dataSource": {
+        "route": 1, "sourceType": "official_store_list",
+        "sourceUrl": "https://www.tokyoislands-net.jp/shop/experience/?genre%5B%5D=tavern",
+        "collectedAt": "2026-04-17T00:00:00+09:00", "collectedBy": "system", "verified": true, "verifiedAt": "2026-04-17T00:00:00+09:00"
+      },
+      "createdAt": "2026-04-17T00:00:00+09:00", "updatedAt": "2026-04-17T07:00:00+09:00", "isActive": true,
+      "adminNotes": "tokyoislands-net.jp公式掲載。2026年2月口コミ確認済み。"
+    },
+    {
+      "id": "store-r1-daisan-shinseimaru",
+      "name": "第三新生丸",
+      "nameKana": "だいさんしんせいまる",
+      "category": "izakaya",
+      "address": "東京都世田谷区北沢2-15-6",
+      "addressDetail": "B1",
+      "prefecture": "東京都",
+      "city": "世田谷区",
+      "postalCode": null,
+      "coordinates": { "lat": 35.6635, "lng": 139.6682, "geocoded": true, "geocodedAt": "2026-04-17T00:00:00+09:00", "geocoder": "nominatim" },
+      "isOfficialPartner": true,
+      "featuredIslandId": "hachijojima",
+      "featuredIslandComment": "八丈島出身のオーナーが父の漁船名を店名に。島寿司・くさやなど八丈島の食と焼酎を提供。",
+      "handled_brands": ["情け嶋", "八重椿", "黒潮"],
+      "stockInfo": [
+        { "islandId": "hachijojima", "brandIds": [], "stockLevel": "normal", "notes": "八丈島出身オーナー。島寿司・くさや・あしたば天ぷら直送" }
+      ],
+      "phone": "03-6322-1933",
+      "website": null,
+      "dataSource": {
+        "route": 1, "sourceType": "official_store_list",
+        "sourceUrl": "https://www.tokyoislands-net.jp/shop/experience/?genre%5B%5D=tavern",
+        "collectedAt": "2026-04-17T00:00:00+09:00", "collectedBy": "system", "verified": true, "verifiedAt": "2026-04-17T00:00:00+09:00"
+      },
+      "createdAt": "2026-04-17T00:00:00+09:00", "updatedAt": "2026-04-17T07:00:00+09:00", "isActive": true,
+      "adminNotes": "マイナビニュース2017年記事で八丈島出身オーナー・父の漁船名由来と確認。"
+    },
+    {
+      "id": "store-r1-akamaru",
+      "name": "赤◯ AKAMARU",
+      "nameKana": "あかまる",
+      "category": "bar",
+      "address": "東京都新宿区新宿6-28-8",
+      "addressDetail": "ラ・ベルティ新宿1F",
+      "prefecture": "東京都",
+      "city": "新宿区",
+      "postalCode": null,
+      "coordinates": { "lat": 35.6953, "lng": 139.7102, "geocoded": true, "geocodedAt": "2026-04-17T00:00:00+09:00", "geocoder": "nominatim" },
+      "isOfficialPartner": true,
+      "featuredIslandId": "hachijojima",
+      "featuredIslandComment": "八丈島焼酎を中心に東京島酒を提供するバー。",
+      "handled_brands": ["情け嶋", "八重椿"],
+      "stockInfo": [
+        { "islandId": "hachijojima", "brandIds": [], "stockLevel": "normal" }
+      ],
+      "phone": "03-6302-1931",
+      "website": null,
+      "dataSource": {
+        "route": 1, "sourceType": "official_store_list",
+        "sourceUrl": "https://www.tokyoislands-net.jp/shop/experience/?genre%5B%5D=tavern",
+        "collectedAt": "2026-04-17T00:00:00+09:00", "collectedBy": "system", "verified": true, "verifiedAt": "2026-04-17T00:00:00+09:00"
+      },
+      "createdAt": "2026-04-17T00:00:00+09:00", "updatedAt": "2026-04-17T07:00:00+09:00", "isActive": true,
+      "adminNotes": "tokyoislands-net.jp公式掲載。2025年6月口コミ確認済み。"
+    },
+    {
+      "id": "store-r1-tokyo-shimazakaba-dai",
+      "name": "東京島酒場 大",
+      "nameKana": "とうきょうしまざかば だい",
+      "category": "izakaya",
+      "address": "東京都千代田区鍛冶町1-8-2",
+      "addressDetail": "スズトミビルB1F",
+      "prefecture": "東京都",
+      "city": "千代田区",
+      "postalCode": null,
+      "coordinates": { "lat": 35.6919, "lng": 139.7720, "geocoded": true, "geocodedAt": "2026-04-17T00:00:00+09:00", "geocoder": "nominatim" },
+      "isOfficialPartner": true,
+      "featuredIslandId": "miyakejima",
+      "featuredIslandComment": "三宅島出身のオーナーが営む全島酒揃えの島酒場。三宅島の石を箸置きに使用。神田駅近。",
+      "handled_brands": ["雄山一", "御神火", "嶋自慢", "盛若", "情け嶋", "八重椿", "青酎", "あおちゅう"],
+      "stockInfo": [
+        { "islandId": "miyakejima",  "brandIds": [], "stockLevel": "rich"   },
+        { "islandId": "kozushima",   "brandIds": [], "stockLevel": "normal" },
+        { "islandId": "niijima",     "brandIds": [], "stockLevel": "normal" },
+        { "islandId": "hachijojima", "brandIds": [], "stockLevel": "normal" },
+        { "islandId": "oshima",      "brandIds": [], "stockLevel": "normal" },
+        { "islandId": "aogashima",   "brandIds": [], "stockLevel": "normal" }
+      ],
+      "phone": "03-6260-7170",
+      "website": "https://kurotokage.jp/dai/",
+      "dataSource": {
+        "route": 1, "sourceType": "official_store_list",
+        "sourceUrl": "https://www.tokyoislands-net.jp/shop/experience/?genre%5B%5D=tavern",
+        "collectedAt": "2026-04-17T00:00:00+09:00", "collectedBy": "system", "verified": true, "verifiedAt": "2026-04-17T00:00:00+09:00"
+      },
+      "createdAt": "2026-04-17T00:00:00+09:00", "updatedAt": "2026-04-17T07:00:00+09:00", "isActive": true,
+      "adminNotes": "オーナー浅沼大氏が三宅島出身（RESTA記事確認）。全6島対応。神田エリア。"
+    },
+    {
+      "id": "store-r1-sud-terakoya",
+      "name": "SUD Restaurant / TERAKOYA",
+      "nameKana": "さうどれすとらん てらこや",
+      "category": "restaurant",
+      "address": "東京都港区海岸1-10-30 atre竹芝タワー棟2F",
+      "addressDetail": "atre竹芝タワー棟2F",
+      "prefecture": "東京都",
+      "city": "港区",
+      "postalCode": "105-0022",
+      "coordinates": {
+        "lat": 35.6558,
+        "lng": 139.7589,
+        "geocoded": true,
+        "geocodedAt": "2026-04-17T07:00:00+09:00",
+        "geocoder": "nominatim"
+      },
+      "isOfficialPartner": true,
+      "featuredIslandId": "aogashima",
+      "featuredIslandComment": "1954年創業グランメゾン支店。東京諸島全11島の食材を使った料理。竹芝客船ターミナル隣接。",
+      "handled_brands": ["御神火", "嶋自慢", "盛若", "雄山一", "情け嶋", "八重椿", "青酎", "さくゆり", "小笠原ラム"],
+      "stockInfo": [
+        { "islandId": "oshima",      "brandIds": [], "stockLevel": "normal" },
+        { "islandId": "toshima",     "brandIds": [], "stockLevel": "normal" },
+        { "islandId": "niijima",     "brandIds": [], "stockLevel": "normal" },
+        { "islandId": "shikinejima", "brandIds": [], "stockLevel": "normal" },
+        { "islandId": "kozushima",   "brandIds": [], "stockLevel": "normal" },
+        { "islandId": "miyakejima",  "brandIds": [], "stockLevel": "normal" },
+        { "islandId": "mikurajima",  "brandIds": [], "stockLevel": "normal" },
+        { "islandId": "hachijojima", "brandIds": [], "stockLevel": "normal" },
+        { "islandId": "aogashima",   "brandIds": [], "stockLevel": "normal" },
+        { "islandId": "chichijima",  "brandIds": [], "stockLevel": "normal" },
+        { "islandId": "hahajima",    "brandIds": [], "stockLevel": "normal" }
+      ],
+      "phone": "03-5422-1073",
+      "website": "https://www.tokyoislands-net.jp/shop/experience/",
+      "dataSource": {
+        "route": 1,
+        "sourceType": "official_store_list",
+        "sourceUrl": "https://www.tokyoislands-net.jp/shop/experience/",
+        "collectedAt": "2026-04-17T07:00:00+09:00",
+        "collectedBy": "system",
+        "verified": true,
+        "verifiedAt": "2026-04-17T07:00:00+09:00"
+      },
+      "createdAt": "2026-04-17T07:00:00+09:00",
+      "updatedAt": "2026-04-17T07:00:00+09:00",
+      "isActive": true,
+      "adminNotes": "tokyoislands-net.jp公式掲載。1954年創業グランメゾン支店。全11島食材使用。竹芝atre2F。"
+    },
+    {
+      "id": "store-r1-bonin-island-chef",
+      "name": "Bonin Island Chef",
+      "nameKana": "ぼにんあいらんどしぇふ",
+      "category": "restaurant",
+      "address": "東京都文京区関口1-1-4",
+      "addressDetail": null,
+      "prefecture": "東京都",
+      "city": "文京区",
+      "postalCode": "112-0014",
+      "coordinates": {
+        "lat": 35.7090,
+        "lng": 139.7246,
+        "geocoded": true,
+        "geocodedAt": "2026-04-17T07:00:00+09:00",
+        "geocoder": "nominatim"
+      },
+      "isOfficialPartner": true,
+      "featuredIslandId": "chichijima",
+      "featuredIslandComment": "父島（Bonin Island）出身シェフによる小笠原直送食材の創作料理。父島・母島の島酒を提供。江戸川橋駅近。",
+      "handled_brands": ["小笠原ラム", "パッションリキュール"],
+      "stockInfo": [
+        { "islandId": "chichijima", "brandIds": [], "stockLevel": "rich",   "notes": "小笠原直送食材。前シェフが父島Charlesで勤務歴" },
+        { "islandId": "hahajima",   "brandIds": [], "stockLevel": "normal" }
+      ],
+      "phone": "03-3235-0070",
+      "website": null,
+      "dataSource": {
+        "route": 1,
+        "sourceType": "official_store_list",
+        "sourceUrl": "https://www.tokyoislands-net.jp/shop/experience/",
+        "collectedAt": "2026-04-17T07:00:00+09:00",
+        "collectedBy": "system",
+        "verified": true,
+        "verifiedAt": "2026-04-17T07:00:00+09:00"
+      },
+      "createdAt": "2026-04-17T07:00:00+09:00",
+      "updatedAt": "2026-04-17T07:00:00+09:00",
+      "isActive": true,
+      "adminNotes": "tokyoislands-net.jp公式掲載。父島Bonin Islands（小笠原）専門。江戸川橋。火曜定休。"
+    }
+  ]
+}
